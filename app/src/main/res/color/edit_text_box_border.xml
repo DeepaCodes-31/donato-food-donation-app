@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/white" android:state_focused="true"/>
+    <item android:alpha="0.87" android:color="@color/white" android:state_hovered="true"/>
+    <item android:alpha="0.12" android:color="@color/white" android:state_enabled="false"/>
+    <item android:alpha="0.38" android:color="@color/white"/>
+    <!--
+    Define the primary colors for your application theme.
+    These are referenced by your themes.xml file.
+    -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorAccent">#03DAC5</color> <!-- Example Accent Color (Teal) -->
+
+    <!-- You can also add other colors your app might use -->
+    <color name="colorPrimary">#FF000000</color> <!-- Using black as primary -->
+    <color name="colorPrimaryDark">#FF000000</color>
+</selector>

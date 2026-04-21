@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your app's branding colors -->
+    <color name="colorPrimary">#F25D72DE</color>
+    <color name="colorPrimaryDark">#F25D72DE</color>
+    <color name="colorAccent">#FF03DAC5</color>
+    <color name="gray">#808080</color>
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

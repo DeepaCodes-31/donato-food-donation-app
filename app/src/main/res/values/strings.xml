@@ -1,0 +1,63 @@
+<resources>
+    <!-- The name of your application -->
+    <string name="app_name">Donato</string>
+
+    <!-- Strings used for navigation drawer menu items -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Menu items that were previously missing -->
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+    <!-- You can add any other text that appears in your app here -->
+    <!-- For example: -->
+    <string name="welcome_message">Welcome to Donato!</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="name_error" />
+    <string name="email_error" />
+    <string name="error_invalid_email" />
+    <string name="phone_error" />
+    <!-- Strings for About Us screen -->
+    <string name="about_us_title">About Donato</string>
+    <string name="app_logo_description">Application Logo</string>
+    <string name="about_us_description">Welcome to Donato! Our mission is to connect people and facilitate giving back to the community. This app provides a platform for donations, volunteering, and support. Thank you for being a part of our journey.</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_email">Your Email</string>
+    <string name="your_message">Your Message</string>
+    <string name="submit">Submit</string>
+    <string name="Contact_us">Contact Us</string>
+    <string name="Full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="Your_message">Your Message</string>
+    <string name="Submit">Submit</string>
+    <string name="about_us">About Us</string>
+    <string name="message_error">\n\n</string>
+    <string name="About_us">About Us</string>
+    <string name="About_Us">About Us</string>
+    <string name="full_name" />
+    <string name="enter_donation_details">Enter Donation Details</string>
+    <string name="your_full_name">Your Full Name</string>
+    <string name="description_e_g_food_items">Description (e.g., Food items)</string>
+    <string name="submit_donation">Submit Donation</string>
+    <string name="version_1_0">Version 1.0</string>
+    <string name="welcome_to_donato">Welcome to Donato</string>
+    <string name="connecting_those_who_have_with_those_who_need">Connecting those who have with those who need.</string>
+    <string name="your_history">Your History</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="no_history_found">\n</string>
+    <string name="claim_this_donation">Claim This Donation</string>
+    <string name="snippet">Snippet</string>
+    <string name="title">Title</string>
+
+
+</resources>

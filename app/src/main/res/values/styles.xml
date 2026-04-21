@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        This file is for styling specific UI widgets, not for defining app-wide themes.
+        Application themes should be defined in /res/values/themes.xml.
+    -->
+
+    <!-- Style for the Material Design Outlined Text Input Layout -->
+    <style name="MyTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:textColorHint">@color/grey</item> <!-- Changed to a standard color -->
+        <item name="boxStrokeColor">@color/edit_text_box_border</item>
+    </style>
+
+    <!-- Style for the EditText inside the TextInputLayout -->
+    <style name="MyTextInputEditText" parent="ThemeOverlay.MaterialComponents.TextInputEditText.OutlinedBox.Dense">
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="DashboardCardContent"></style>
+
+    <style name="DashboardCard"></style>
+
+    <style name="DashboardCardText"></style>
+
+    <style name="DashboardCardIcon"></style>
+
+</resources>

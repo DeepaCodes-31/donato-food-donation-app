@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="history_data_textview" type="id" />
+    <item name="history_progressbar" type="id" />
+    <item name="history_toolbar" type="id" />
+    <item name="data" type="id" />
+    <item name="info_title" type="id" />
+    <item name="info_snippet" type="id" />
+    <item name="claim_button" type="id" />
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?><!-- The <selector> tag is the required root tag for a color state list -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- State when the button is pressed -->
+    <item android:state_pressed="true"
+        android:color="#C0C0C0"/> <!-- A light gray color for the pressed state -->
+
+    <!-- State when the button is enabled but not pressed -->
+    <item android:state_enabled="true"
+        android:color="@color/colorAccent"/> <!-- Your app's accent color (or any other color) -->
+
+    <!-- Default state (e.g., when the button is disabled) -->
+    <item android:color="#E0E0E0"/> <!-- A default, lighter gray color -->
+
+</selector>

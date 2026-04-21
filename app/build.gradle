@@ -1,0 +1,64 @@
+plugins {
+    id 'com.android.application'
+    // This plugin is required for modern Android development
+    id 'org.jetbrains.kotlin.android'
+    // This plugin is for Firebase services
+    id 'com.google.gms.google-services'
+}
+
+android {
+    // The namespace must be defined here, not in the Manifest
+    namespace 'com.example.donato'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.donato"
+        // This was increased to 23 to be compatible with the Firebase library
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        multiDexEnabled true
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    // Standard Android libraries
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.constraintlayout
+    implementation libs.core.splashscreen
+
+    // Firebase Libraries (You have these correct)
+    implementation libs.firebase.auth
+    implementation libs.firebase.database
+    implementation libs.firebase.messaging
+
+    // Google Play Services for Maps
+    implementation libs.play.services.maps
+    implementation libs.play.services.location
+
+    // Testing libraries
+    testImplementation libs.junit
+    androidTestImplementation libs.junit.v115
+    androidTestImplementation libs.espresso.core.v351
+}
