@@ -42,31 +42,31 @@ The system uses Firebase Realtime Database for instant data synchronization and 
 ## Screenshots
 
 ### Login
-![Login](screenshots/login.jpeg)
+![Login](login.jpeg)
 
 ### Register
-![Register](screenshots/register.jpeg)
+![Register](register.jpeg)
 
 ### Available Food
-![Available](screenshots/available.jpeg)
+![Available](available.jpeg)
 
 ### Donate Food
-![Donate](screenshots/donate.jpeg)
+![Donate](donate.jpeg)
 
 ### Food Map
-![Map](screenshots/map.jpeg)
+![Map](map.jpeg)
 
 ### Receiver Request
-![Receive](screenshots/receive.jpeg)
+![Receive](receiverrequest.jpeg)
 
 ### Notification
-![Notification](screenshots/notification.jpeg)
+![Notification](notification.jpeg)
 
 ### Claimed Status
-![Claimed](screenshots/claimed.jpeg)
+![Claimed](claimedstatus.jpeg)
 
 ### History
-![History](screenshots/history.jpeg)
+![History](history.jpeg)
 
 
 ## Setup Instructions
