@@ -41,7 +41,7 @@ The system uses Firebase Realtime Database for instant data synchronization and 
 
 ## Screenshots
 
-### Landing / Available Food
+### Available Food
 ![Available](screenshots/available.jpeg)
 
 ### Login
@@ -88,7 +88,3 @@ The system uses Firebase Realtime Database for instant data synchronization and 
 
 This project is developed for academic and learning purposes.
 
-
-## License
-
-This project is for academic and learning purposes.
