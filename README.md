@@ -41,14 +41,14 @@ The system uses Firebase Realtime Database for instant data synchronization and 
 
 ## Screenshots
 
-### Available Food
-![Available](screenshots/available.jpeg)
-
 ### Login
 ![Login](screenshots/login.jpeg)
 
 ### Register
 ![Register](screenshots/register.jpeg)
+
+### Available Food
+![Available](screenshots/available.jpeg)
 
 ### Donate Food
 ![Donate](screenshots/donate.jpeg)
@@ -56,7 +56,7 @@ The system uses Firebase Realtime Database for instant data synchronization and 
 ### Food Map
 ![Map](screenshots/map.jpeg)
 
-### Receive Requests
+### Receiver Request
 ![Receive](screenshots/receive.jpeg)
 
 ### Notification
